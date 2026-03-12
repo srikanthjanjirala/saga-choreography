@@ -1,0 +1,19 @@
+global:
+  scrape_interval: 10s
+
+scrape_configs:
+
+  - job_name: "booking-service"
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ["booking-service:9191"]
+
+  - job_name: "payment-service"
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ["payment-service:9092"]
+
+  - job_name: "seat-inventory-service"
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ["seat-inventory-service:9292"]

@@ -1,9 +1,9 @@
 spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/javatechie
+    url: jdbc:mysql://mysql:3306/saga_pattern_choreography
     username: root
-    password: Password
+    password: root
 
   jpa:
     show-sql: true
@@ -21,7 +21,7 @@ spring:
 #      mode: always
 
   kafka:
-    bootstrap-servers: localhost:9092
+    bootstrap-servers: kafka:9092
     producer:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
